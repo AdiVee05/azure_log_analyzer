@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../../../Projects/azure_log_analyzer"
+		}
+	],
+	"settings": {
+		"debug.internalConsoleOptions": "neverOpen"
+	}
+}
